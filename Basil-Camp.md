@@ -1,4 +1,4 @@
-![basil Camp](wiki/images/basilCamp_banner_02.png)
+![basil Camp](images/basilCamp_banner_02.png)
 
 ### Willkommen zum Basil Camp!
 
