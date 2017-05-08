@@ -54,7 +54,7 @@ for(var i = 0; i < 10; i++) {
 ```
 
 Die Syntax `for(var i = 0; i < 10; i++)` schlüsselt sich folgendermaßen auf:
-###### * `var i = 0` Die Schleife zählt ab `0`.
+* `var i = 0` Die Schleife zählt ab `0`.
 * `i < 10` Die Schleife zählt weiter so lange `i` kleiner als `10` ist (und damit in der Regel 10 Schritte lang).
 * `i++` Mit jedem Schleifenablauf wird `i` um `1` erhöht.
 
@@ -64,4 +64,59 @@ var names = ["Max", "Erika", "Jean", "John"];
 for(var i = 0; i < names.length; i++) {
   b.println(names[i]);           // --> "Max", "Erika" ...
 }
+```
+
+### if-else
+Mit den Anweisungen `if` und `else` lässt sich der eigentlich lineare Programmablauf verzweigen. Die Befehlsfolge im `if`-Statement wird nur ausgeführt, wenn die Bedingung in den runden Klammern zutrifft. Andernfalls wird die Befehlsfolge im (optionalen) `else`-Statement ausgeführt.
+
+```js
+// if-else Anweisung, die überprüft, ob i kleiner als drei ist oder nicht
+if(x < 3) {
+  b.println("x ist kleiner als 3");
+} else {
+  b.println("x ist nicht kleiner als 3");
+}
+```
+
+### Arrays
+Wenn eine ganze Liste von Daten abgespeichert werden muss, verwendet man einen Array. Der Array enthält alle Werte, kann erweitert oder gekürzt werden und kann in einer Schleife durchlaufen werden. Der Zugriff folgt über Index-Nummern. Ein Array beginnt immer mit dem Index `0`.
+
+```js
+// Erstellen eines Arrays mit drei Namen
+var names = ["Max", "Erika", "Jean"];
+
+// Gesamten Array ausgeben
+b.println(names);
+
+// Zweites (!) Array-Element ausgeben
+b.println(names[1]);
+```
+
+```js
+var names = ["Max", "Erika", "Jean"];
+
+// Hinzufügen eines weiteren Namens ans Ende
+names.push("John");
+b.println(names);                // --> Max,Erika,Jean,John
+
+// Entfernen eines Elements von Index 2 des Arrays
+names.splice(2, 1);
+b.println(names);                // --> Max,Erika,John
+```
+
+```js
+// Array mit einem for-loop durchlaufen
+var names = ["Max", "Erika", "Jean"];
+for(var i = 0; i < names.length; i++) {
+  b.println(names[i]);           // --> "Max", "Erika" ...
+}
+```
+
+### Eingabe / Ausgabe
+Mit dem Befehl `prompt()` kann eine Eingabe vom Benutzer abgefragt werden, die dann in einer Variablen abgespeichert wird. Mit dem Befehl `alert()` kann ein Text in einem Hinweisfenster ausgegeben werden.
+
+```js
+// Eingabe mit prompt() und anschließende Ausgabe des Ergebnisses
+var age = prompt("Wie alt bist du?");
+alert("Du bist " + age + " Jahre alt.");
 ```
