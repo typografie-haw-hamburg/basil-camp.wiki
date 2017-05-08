@@ -46,14 +46,17 @@ var number2 = (1 + 2) * 5;       // --> 15
 ### for-loop
 Ein for-loop ist eine Schleife, mit der man eine Befehlfolge mehrere Male ausführen kann. Dabei legt man eine Zählvariable fest (meist `i`), die die Nummer des aktuellen Durchlaufs enthält.
 
-`var i = 0`{.js}: Test
-
 ```js
 // for-loop, zählt von 0 bis 9 hoch
 for(var i = 0; i < 10; i++) {
   b.println(i);                  // --> 0, 1, 2 ...
 }
 ```
+
+Die Syntax `for(var i = 0; i < 10; i++)` schlüsselt sich folgendermaßen auf:
+`var i = 0` Die Schleife zählt ab `0`.
+`i < 10` Die Schleife zählt weiter so lange `i` kleiner als `10` ist (und damit in der Regel 10 Schritte lang).
+`i++` Mit jedem Schleifenablauf wird `i` um `1` erhöht.
 
 ```js
 // for-loop, gibt alle Strings einen Arrays aus
