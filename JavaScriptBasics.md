@@ -6,7 +6,7 @@ Kommentare werden bei der Scriptausführung ignoriert und dienen dazu den eigene
 ```
 
 ### Variablen
-In Variablen kann man Werte oder Objekte speichern, um später noch einmal darauf zurückgreifen zu können. Die gespeicherten Werte können jederzeit geänder werden.
+In Variablen kann man Werte oder Objekte speichern, um später noch einmal darauf zurückgreifen zu können. Die gespeicherten Werte können jederzeit geändert werden.
 
 ```js
 // Variablen festlegen
@@ -28,7 +28,7 @@ myString = myString + " Welt!";  // --> "Hallo Welt!"
 ```
 
 ### Rechnen
-Mit den Symbolen `+`, `-`, `*` und `/` kann gerechnet werden.
+Mit den Symbolen `+`, `-`, `*` und `/` kann gerechnet werden. Es gilt Punkt- vor Strichrechnung.
 ```js
 // Grundrechenarten
 var sum = 4 + 8;                 // --> 12
@@ -38,7 +38,27 @@ var quotient = 4 / 8;            // --> 0.5
 ```
 
 ```js
-// Es gilt Punkt- vor Strichrechnung
+// Punkt- vor Strichrechnung
 var number1 = 1 + 2 * 5;         // --> 11
 var number2 = (1 + 2) * 5;       // --> 15
+```
+
+### for-loop
+Ein for-loop ist eine Schleife, mit der man eine Befehlfolge mehrere Male ausführen kann. Dabei legt man eine Zählvariable fest (meist `i`), die die Nummer des aktuellen Durchlaufs enthält.
+
+`var i = 0`{.js}: Test
+
+```js
+// for-loop, zählt von 0 bis 9 hoch
+for(var i = 0; i < 10; i++) {
+  b.println(i);                  // --> 0, 1, 2 ...
+}
+```
+
+```js
+// for-loop, gibt alle Strings einen Arrays aus
+var names = ["Max", "Erika", "Jean", "John"];
+for(var i = 0; i < names.length; i++) {
+  b.println(names[i]);           // --> "Max", "Erika" ...
+}
 ```
