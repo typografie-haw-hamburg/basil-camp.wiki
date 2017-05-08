@@ -1,11 +1,11 @@
-#### Kommentare
+### Kommentare
 Kommentare werden bei der Scriptausführung ignoriert und dienen dazu den eigenen Code zu kommentieren.
 
 ```js
 // Kommentare werden mit zwei Schrägstrichen eingeleitet
 ```
 
-#### Variablen
+### Variablen
 In Variablen kann man Werte oder Objekte speichern, um später noch einmal darauf zurückgreifen zu können. Die gespeicherten Werte können jederzeit geänder werden.
 
 ```js
@@ -27,7 +27,7 @@ var myString = "Hallo";
 myString = myString + " Welt!";  // --> "Hallo Welt!"
 ```
 
-#### Rechnen
+### Rechnen
 Mit den Symbolen `+`, `-`, `*` und `/` kann gerechnet werden.
 ```js
 // Grundrechenarten
