@@ -1,5 +1,5 @@
 ##### Inhalt
-[Kommentare](#kommentare)
+[Kommentare](#<kommentare>)
 [Variablen](#variablen)
 [Rechnen](#rechnen)
 [for-loop](#for-loop)
