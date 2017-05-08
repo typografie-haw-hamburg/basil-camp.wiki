@@ -1,3 +1,12 @@
+##### Inhalt
+[Kommentare](#kommentare)
+[Variablen](#variablen)
+[Rechnen](#rechnen)
+[for-loop](#for-loop)
+[if-else](#if-else)
+[Arrays](#arrays)
+[Eingabe / Ausgabe](#eingabe--ausgabe)
+
 ### Kommentare
 Kommentare werden bei der Scriptausführung ignoriert und dienen dazu den eigenen Code zu kommentieren.
 
@@ -90,6 +99,8 @@ b.println(names);
 
 // Zweites (!) Array-Element ausgeben
 b.println(names[1]);
+
+// Länge eines Arrays ausgeben
 ```
 
 ```js
