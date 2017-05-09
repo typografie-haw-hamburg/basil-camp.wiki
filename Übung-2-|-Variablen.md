@@ -11,8 +11,9 @@ Wieder ein Dreieck! Verwendet diesmal b.beginShape() und b.endShape(). Damit der
 Fügt nun in euer triangle-Skript folgenden Code ein und seht was passiert:
 
 ```js
-var myText = "I LOVE MY TRIANGLE; 
-var xPos = 20; var yPos = 20; 
+var myText = "I LOVE MY TRIANGLE"; 
+var xPos = 20; 
+var yPos = 20; 
 var widthTextframe = 150; 
 var heightTextframe = 30; 
 b.text(myText, xPos, yPos, widthTextframe, heightTextframe);
