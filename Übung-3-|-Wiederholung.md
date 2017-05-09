@@ -9,4 +9,4 @@ Entwickelt ausgehend von eurem Minuszeichen-Raster eine interessante Gestaltung 
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Übung 2 | Variablen](Übung-2-|-Variablen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 2 | Variablen   >>](wiki/Übung-2-|-Variablen)
+[<<&nbsp;&nbsp;&nbsp;Übung 2 | Variablen](Übung-2-|-Variablen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 2 | Variablen   >>](Übung-2-|-Variablen)
