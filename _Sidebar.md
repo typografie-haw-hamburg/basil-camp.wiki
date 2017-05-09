@@ -4,7 +4,7 @@
 * [[Ü1]]
 * [[Ü2]]
 
-**<a href="example.com" target="_blank">basil.js Reference</a>**
+**<a href="https://basiljs.github.io/" target="_blank">basil.js Reference</a>**
 
 **[basil.js Reference](https://basiljs.github.io/)**
 
