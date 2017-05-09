@@ -4,17 +4,10 @@
 * [[Ü1]]
 * [[Ü2]]
 
-**[[JavaScript]]**
-* [[Variablen]]
-* [[Loops]]
-* [[if else]]
+**[[basil.js Reference](https://basiljs.github.io/)]**
 
-**Tools**
-* [[Sublime]]
+**[[JavaScript Basics]]**
 
-**Resources**
-* [[Links]]
+**[[Sublime Tricks]]**
 
-**Hilfe**
-* [[Debugging]]
-* [[Troubleshooting]]
+**[[Downloads]]**
