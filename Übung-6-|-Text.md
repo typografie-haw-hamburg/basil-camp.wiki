@@ -17,7 +17,7 @@ Der Text steht in einem oder mehreren mit einander verlinkten Textrahmen, jetzt 
 
 Im Typo-Cheatsheet sind die Funktionen aufgelistet, die ihr verwenden könnt. Sucht euch zwei davon aus und wendet sie an.
 
-_optional_:
+_optional_:<br>
 Für die, die es noch wilder treiben wollen: sucht euch ein Wort aus, das sich im eurem Text ein paar mal wiederholt. Versucht, diese mit Linien zu verbinden. Um zu überprüfen, ob es sich um die selben Wörter handelt, arbeitet ihr mit der Eigenschaft `contents`. Um die Positionen der Linien zu bestimmen, findet ihr mit `b.bounds()` die Werte der entsprechenden Wörter heraus.
 
 
