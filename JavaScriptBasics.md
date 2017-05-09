@@ -7,6 +7,8 @@
 [Arrays](#arrays)<br>
 [Eingabe / Ausgabe](#eingabe--ausgabe)
 
+<br>
+
 ### Kommentare
 Kommentare werden bei der Scriptausführung ignoriert und dienen dazu den eigenen Code zu kommentieren.
 
@@ -14,7 +16,7 @@ Kommentare werden bei der Scriptausführung ignoriert und dienen dazu den eigene
 // Kommentare werden mit zwei Schrägstrichen eingeleitet
 ```
 
-<br><br>
+<br>
 
 ### Variablen
 In Variablen kann man Werte oder Objekte speichern, um später noch einmal darauf zurückgreifen zu können. Die gespeicherten Werte können jederzeit geändert werden.
@@ -38,7 +40,7 @@ var myString = "Hallo";
 myString = myString + " Welt!";  // --> "Hallo Welt!"
 ```
 
-<br><br>
+<br>
 
 ### Rechnen
 Mit den Symbolen `+`, `-`, `*` und `/` kann gerechnet werden. Es gilt Punkt- vor Strichrechnung.
@@ -55,6 +57,8 @@ var quotient = 4 / 8;            // --> 0.5
 var number1 = 1 + 2 * 5;         // --> 11
 var number2 = (1 + 2) * 5;       // --> 15
 ```
+
+<br>
 
 ### for-loop
 Ein for-loop ist eine Schleife, mit der man eine Befehlfolge mehrere Male ausführen kann. Eine Zählvariable (meist `i`), enthält die Nummer des aktuellen Durchlaufs.
@@ -79,6 +83,8 @@ for(var i = 0; i < names.length; i++) {
 }
 ```
 
+<br>
+
 ### if-else
 Mit den Anweisungen `if` und `else` lässt sich der eigentlich lineare Programmablauf verzweigen. Die Befehlsfolge im `if`-Statement wird nur ausgeführt, wenn die Bedingung in den runden Klammern zutrifft. Andernfalls wird die Befehlsfolge im (optionalen) `else`-Statement ausgeführt.
 
@@ -90,6 +96,8 @@ if(x < 3) {
   b.println("x ist nicht kleiner als 3");
 }
 ```
+
+<br>
 
 ### Arrays
 Wenn eine ganze Liste von Daten abgespeichert werden muss, verwendet man einen Array. Der Array enthält alle Werte, kann erweitert oder gekürzt werden und kann in einer Schleife durchlaufen werden. Der Zugriff folgt über Index-Nummern. Ein Array beginnt immer mit dem Index `0`.
@@ -126,6 +134,8 @@ for(var i = 0; i < names.length; i++) {
   b.println(names[i]);           // --> "Max", "Erika" ...
 }
 ```
+
+<br>
 
 ### Eingabe / Ausgabe
 Mit dem Befehl `prompt()` kann eine Eingabe vom Benutzer abgefragt werden, die dann in einer Variablen abgespeichert wird. Mit dem Befehl `alert()` kann ein Text in einem Hinweisfenster ausgegeben werden.
