@@ -23,4 +23,4 @@ _Achtung: jeder Variablenname darf in einem Skript nur einmal vorkommen. Falls i
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Übung 1 | Formen](Übung-1-|-Formen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 2 | Variablen   >>](wiki/Übung-2-|-Variablen)
+[<<&nbsp;&nbsp;&nbsp;Übung 1 | Formen](Übung-1-|-Formen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 3 | Wiederholung   >>](wiki/Übung-2-|-Wiederholung)

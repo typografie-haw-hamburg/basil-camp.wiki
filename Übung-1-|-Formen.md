@@ -4,6 +4,6 @@ Gerade haben wir wunderschöne Brüste gebaut. Konstruiert nun die Brüste eines
 ### Ü 1.2 b.triangle
 Zeichnet ein Dreieck aus drei Linien. Achtet darauf, dass sich die Linien an den Ecken genau treffen.
 
-[<<&nbsp;&nbsp;&nbsp;Übersicht](Übungen)
-&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-[Übung 2 | Variablen&nbsp;&nbsp;&nbsp;>>](Übung-2-|-Variablen)
+<br>
+
+[<<&nbsp;&nbsp;&nbsp;Übersicht](Übungen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 2 | Variablen&nbsp;&nbsp;&nbsp;>>](Übung-2-|-Variablen)
