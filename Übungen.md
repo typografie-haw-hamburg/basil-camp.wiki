@@ -1,5 +1,5 @@
 ##### Inhalt
-* [[Übung 1 | Formen]]
+* [[Übung-1-|-Formen]]
 * [[Übung 2 - Variablen]]
 * [[Ü3 - Wiederholung]]
 * [[Ü4 - Zufall]]
