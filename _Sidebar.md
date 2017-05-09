@@ -1,10 +1,10 @@
 **[[Home]]**
 
-**basil.js**
-* [[basil.js Funktionen]]
-* [[basil.js Wishlist]]
+**Übungen**
+* [[Ü1]]
+* [[Ü2]]
 
-**JavaScript**
+**[[JavaScript]]**
 * [[Variablen]]
 * [[Loops]]
 * [[if else]]

@@ -1,4 +1,4 @@
-#### Inhalt
+##### Inhalt
 [Kommentare](#kommentare)<br>
 [Variablen](#variablen)<br>
 [Rechnen](#rechnen)<br>
@@ -9,7 +9,7 @@
 
 <br>
 
-### Kommentare
+#### Kommentare
 Kommentare werden bei der Scriptausführung ignoriert und dienen dazu den eigenen Code zu kommentieren.
 
 ```js
@@ -18,7 +18,7 @@ Kommentare werden bei der Scriptausführung ignoriert und dienen dazu den eigene
 
 <br>
 
-### Variablen
+#### Variablen
 In Variablen kann man Werte oder Objekte speichern, um später noch einmal darauf zurückgreifen zu können. Die gespeicherten Werte können jederzeit geändert werden.
 
 ```js
@@ -42,7 +42,7 @@ myString = myString + " Welt!";  // --> "Hallo Welt!"
 
 <br>
 
-### Rechnen
+#### Rechnen
 Mit den Symbolen `+`, `-`, `*` und `/` kann gerechnet werden. Es gilt Punkt- vor Strichrechnung.
 ```js
 // Grundrechenarten
@@ -60,7 +60,7 @@ var number2 = (1 + 2) * 5;       // --> 15
 
 <br>
 
-### for-loop
+#### for-loop
 Ein for-loop ist eine Schleife, mit der man eine Befehlfolge mehrere Male ausführen kann. Eine Zählvariable (meist `i`), enthält die Nummer des aktuellen Durchlaufs.
 
 ```js
@@ -85,7 +85,7 @@ for(var i = 0; i < names.length; i++) {
 
 <br>
 
-### if-else
+#### if-else
 Mit den Anweisungen `if` und `else` lässt sich der eigentlich lineare Programmablauf verzweigen. Die Befehlsfolge im `if`-Statement wird nur ausgeführt, wenn die Bedingung in den runden Klammern zutrifft. Andernfalls wird die Befehlsfolge im (optionalen) `else`-Statement ausgeführt.
 
 ```js
@@ -99,7 +99,7 @@ if(x < 3) {
 
 <br>
 
-### Arrays
+#### Arrays
 Wenn eine ganze Liste von Daten abgespeichert werden muss, verwendet man einen Array. Der Array enthält alle Werte, kann erweitert oder gekürzt werden und kann in einer Schleife durchlaufen werden. Der Zugriff folgt über Index-Nummern. Ein Array beginnt immer mit dem Index `0`.
 
 ```js
@@ -137,7 +137,7 @@ for(var i = 0; i < names.length; i++) {
 
 <br>
 
-### Eingabe / Ausgabe
+#### Eingabe / Ausgabe
 Mit dem Befehl `prompt()` kann eine Eingabe vom Benutzer abgefragt werden, die dann in einer Variablen abgespeichert wird. Mit dem Befehl `alert()` kann ein Text in einem Hinweisfenster ausgegeben werden.
 
 ```js

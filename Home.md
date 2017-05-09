@@ -4,8 +4,8 @@
 
 Hier ist die Anlaufstelle für alle Downloads, Infos und weiteren Links.
 
-* [Übungen]()
+* [Übungen](Uebungen) - Übung machen den Meister
 * [basil.js Reference](https://basiljs.github.io/) - Alle basil.js-Befehle im Überblick
-* [JavaScript Basics](JavaScriptBasics) - Gängige JavaScript-Befehle
+* [JavaScript Basics](JavaScriptBasics) - JavaScript in aller Kürze
 * [Sublime Tricks]()
 * [Downloads]()
