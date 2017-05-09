@@ -1,8 +1,8 @@
 ##### Inhalt
-[Ü1 - Formen](#kommentare)
-[Ü2 - Formen](#variablen)<br>
-[Ü3 - Formen](#rechnen)<br>
-[Ü4 - Formen](#for-loop)<br>
-[Ü5 - Formen](#if-else)<br>
-[Ü6 - Formen](#arrays)<br>
-[Ü7 - Formen](#eingabe--ausgabe)
+* [[Ü1 - Formen]]
+* [[Ü2 - Variablen]]
+* [[Ü3 - Wiederholung]]
+* [[Ü4 - Zufall]]
+* [[Ü5 - Arrays]]
+* [[Ü6 - Text]]
+* [[Ü7 - Bilder]]
