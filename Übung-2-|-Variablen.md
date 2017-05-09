@@ -5,7 +5,7 @@ Schreibt ein Skript, das zwei Rechtecke zeichnet. Dabei ist eins doppelt so gro�
 Schreibt ein Skript, das in der Mitte der Seite ein Quadrat zeichnet.
 
 ### Ü 2.3 b.trianglePro
-Wieder ein Dreieck! Verwendet diesmal b.beginShape() und b.endShape(). Damit der Pfad auch geschlossen wird, schreibt ihr diesmal b.beginShape(b.CLOSE). Nun könnt ihr das Dreieck einfärben – erkennt ihr im Ergebnis den Unterschied zum Dreieck der letzten Übung?
+Wieder ein Dreieck! Verwendet diesmal `b.beginShape()` und `b.endShape()`. Damit der Pfad auch geschlossen wird, schreibt ihr diesmal `b.beginShape(b.CLOSE)`. Nun könnt ihr das Dreieck einfärben – erkennt ihr im Ergebnis den Unterschied zum Dreieck der letzten Übung?
 
 ### Ü 2.4 b.typoTeaser
 Fügt nun in euer triangle-Skript folgenden Code ein und seht was passiert:
