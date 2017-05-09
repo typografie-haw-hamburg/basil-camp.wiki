@@ -14,6 +14,8 @@ Kommentare werden bei der Scriptausführung ignoriert und dienen dazu den eigene
 // Kommentare werden mit zwei Schrägstrichen eingeleitet
 ```
 
+<br><br>
+
 ### Variablen
 In Variablen kann man Werte oder Objekte speichern, um später noch einmal darauf zurückgreifen zu können. Die gespeicherten Werte können jederzeit geändert werden.
 
@@ -35,6 +37,8 @@ myNumber = 27;                   // --> 27
 var myString = "Hallo";
 myString = myString + " Welt!";  // --> "Hallo Welt!"
 ```
+
+<br><br>
 
 ### Rechnen
 Mit den Symbolen `+`, `-`, `*` und `/` kann gerechnet werden. Es gilt Punkt- vor Strichrechnung.
