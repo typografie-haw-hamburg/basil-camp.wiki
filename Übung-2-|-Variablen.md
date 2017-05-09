@@ -21,4 +21,6 @@ b.text(myText, xPos, yPos, widthTextframe, heightTextframe);
 
 _Achtung: jeder Variablenname darf in einem Skript nur einmal vorkommen. Falls ihr in eurem Skript bereits Variablen mit den Namen deklariert habt, passt ihr einfach den Code oben an._
 
-[<<&nbsp;&nbsp;&nbsp;Übung 1 | Formen](Übung-1-|-Formen) | [Übung 2 | Variablen   >>](wiki/Übung-2-|-Variablen)
+<br>
+
+[<<&nbsp;&nbsp;&nbsp;Übung 1 | Formen](Übung-1-|-Formen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 2 | Variablen   >>](wiki/Übung-2-|-Variablen)
