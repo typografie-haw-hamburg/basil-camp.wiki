@@ -9,4 +9,4 @@ Entwickelt ausgehend von eurem Minuszeichen-Raster eine interessante Gestaltung 
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Übung 2 | Variablen](Übung-2-|-Variablen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 4 | Zufall   >>](Übung-4-|-Zufall)
+[<<&nbsp;&nbsp;&nbsp;Übung 2 | Variablen](Übung-2-|-Variablen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 4 | Wiederholung&nbsp;&nbsp;&nbsp;>>](Übung-4-|-Zufall)
