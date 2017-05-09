@@ -10,10 +10,22 @@ Mit <kbd>Cmd</kbd> + <kbd>D</kbd> lässt sich die nächste Fundstelle einer bere
 
 ![Gleichen Text auswählen](images/Sublime_MultiSelection.gif)
 
+Hat man eine Fundstelle zu viel ausgewählt, kann man mit <kbd>Cmd</kbd> + <kbd>U</kbd> die Auswahl wieder schrittweise rückgängig machen.
+
+## Textbereiche vertikal markieren
+Mit gedrückter <kbd>alt</kbd>-Taste lassen sich zusammenhängende Textbereiche auch vertikal markieren.
+
+![Textbereiche vertikal markieren](images/Sublime_VerticalSelection.gif)
+
 ## Zeilen nach oben/unten verschieben
 Mit <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>↑</kbd> bzw. <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>↓</kbd> lassen sich ausgewählte Zeilen nach oben oder unten verschieben. Wenn keine Zeilen ausgewählt sind, wird die Zeile verschoben, in der sich der Eingabecursor momentan befindet.
 
 ![Zeilen verschieben](images/Sublime_MoveLines.gif)
+
+## Text verschieben
+Text kann in Sublime auch einfach markiert und per Drag & Drop verschoben werden.
+
+![Markierten Text per Drag & Drop verschieben](images/Sublime_DragSelection.gif)
 
 ## Zeilen ein-/ausrücken
 Mit <kbd>Tab</kbd> lassen sich mehrere ausgewählte Zeilen ausrücken. Mit <kbd>Shift</kbd> + <kbd>Tab</kbd> lassen sich mehrere ausgewählte Zeilen einrücken.
