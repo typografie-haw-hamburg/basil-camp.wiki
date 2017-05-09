@@ -1,10 +1,10 @@
 ##### Inhalt
-[Kommentare](#<kommentare>)
-[Variablen](#variablen)
-[Rechnen](#rechnen)
-[for-loop](#for-loop)
-[if-else](#if-else)
-[Arrays](#arrays)
+[Kommentare](#kommentare)<br>
+[Variablen](#variablen)<br>
+[Rechnen](#rechnen)<br>
+[for-loop](#for-loop)<br>
+[if-else](#if-else)<br>
+[Arrays](#arrays)<br>
 [Eingabe / Ausgabe](#eingabe--ausgabe)
 
 ### Kommentare
