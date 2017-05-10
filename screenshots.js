@@ -19,12 +19,12 @@ function draw() {
   b.line(0, i * step, b.width, b.height - (i * step) );
 
 
+  b.stroke(255, 0, 0);
+  b.strokeWeight(5);
+
   b.ellipse(0, 0, side, side);
   b.ellipse(0, 0, side * 2, side * 2);
   b.ellipse(0, 0, side * 3, side * 3);
-
-  b.stroke(255, 0, 0);
-  b.strokeWeight(5);
 
 
 
