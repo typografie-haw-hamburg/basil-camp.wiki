@@ -1,4 +1,4 @@
-Drucken im Workshop
+Drucken im Workshop auf A3+
 
 ## Druckeinstellungen in InDesign
 
@@ -13,6 +13,8 @@ Drucken im Workshop
   - Duplex: `Aus`
   - Dateiname: `[Wunschnamen eintippen]` **(wichtig!)**
 8. Drucken
+
+<br>
 
 ## Druckeinstellungen am Farblaser
 
