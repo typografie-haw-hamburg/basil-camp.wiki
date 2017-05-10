@@ -2,15 +2,14 @@
 Deklariert in einem Skript drei verschiedene Farben und speichert diese in einem Array.
 
 ### Ü 5.2 b.yourTurn
-Kopiert euch folgendes Skript in euer Template:
+Ladet euch folgendes Script herunter:
 
-P5 SKRIPT MIT BALKEN
+[stripesAndStripes.jsx](downloads/stripesAndStripes.jsx)
 
-Ändert die Werte der Variablen und seht, was passiert!
+Kopiert jetzt den eben erstellten Array in das Script und färbt jedes darin erstellte Rechteck mit einer zufälligen Farbe aus eurem Array ein.
 
 ### Ü 5.3 b.lotto
 Schreibt ein Script, dass zufällig sechs Lottozahlen auswürfelt und in sechs Textrahmen schreibt. Ganz klassisch spielen wir 6 aus 49. Dabei müsst ihr darauf achten, dass eine Zahl nicht zwei mal ausgesucht werden kann. Wer will, kann sein Skript so erweitern, dass die Zahlen auch in Textfeldern im InDesign-Dokument gezeigt werden.
-
 
 <br>
 
