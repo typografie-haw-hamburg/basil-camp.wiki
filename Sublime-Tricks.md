@@ -22,7 +22,7 @@ Mit <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>↑</kbd> bzw. <kbd>Cmd</kbd> + <kbd
 
 ![Zeilen verschieben](images/Sublime_MoveLines.gif)
 
-## Text verschieben
+## Textauswahl verschieben
 Text kann in Sublime auch einfach markiert und per Drag & Drop verschoben werden.
 
 ![Markierten Text per Drag & Drop verschieben](images/Sublime_DragSelection.gif)
