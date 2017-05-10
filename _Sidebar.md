@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[Downloads]]**
+
 **[[Übungen]]**
 * [Ü 1 | Formen](Übung-1-|-Formen)
 * [Ü 2 | Variablen](Übung-2-|-Variablen)
@@ -15,4 +17,4 @@
 
 **[[Sublime Tricks]]**
 
-**[[Downloads]]**
+**[[Drucken]]
