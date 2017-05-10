@@ -4,14 +4,15 @@ Drucken im Workshop
 
 1. <kbd>Cmd</kbd> + <kbd>P</kbd>
 2. Drucker anwählen `Farblaser 2 kostenpflichtig!`
-3. `Seite einrichten ...`
-4. Im neuen Fenster Papierformat `Super B/A3`
-5. `Drucker ...`
+3. Auf `Seite einrichten ...` klicken
+4. Im neuen Fenster Papierformat `Super B/A3` einstellen, <kbd>OK</kbd>
+5. Auf `Drucker ...` klicken
 6. Im neuen Fenster auf `Layout` klicken, dort `Fiery Funktionen` auswählen
 7. Weitere Einstellungen unter Schnellzugriff
   - Ziel: `Mailbox`
   - Duplex: `Aus`
   - Dateiname: `[Wunschnamen eintippen]` **(wichtig!)**
+8. Drucken
 
 ## Druckeinstellungen am Farblaser
 
