@@ -9,9 +9,9 @@ Drucken im Workshop auf A3+
 5. Auf `Drucker ...` klicken
 6. Im neuen Fenster auf `Layout` klicken, dort `Fiery Funktionen` auswählen
 7. Weitere Einstellungen unter Schnellzugriff
-  - Ziel: `Mailbox`
-  - Duplex: `Aus`
-  - Dateiname: `[Wunschnamen eintippen]` **(wichtig!)**
+  * Ziel: `Mailbox`
+  * Duplex: `Aus`
+  * Dateiname: `[Wunschnamen eintippen]` **(wichtig!)**
 8. Drucken
 
 <br>
