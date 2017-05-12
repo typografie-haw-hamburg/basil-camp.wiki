@@ -13,7 +13,6 @@ Zeichnet ein Dreieck aus drei Linien. Achtet darauf, dass sich die Linien an den
 <script src="https://gist.github.com/benbalter/5555251.js?file=gist.md"></script>
 
 ### Ü 1.2
-<script src="https://gist.github.com/benbalter/5555251.js"></script>
-<script src="https://gist.github.com/benbalter/5555251.js?file=gist.md"></script>
+<script src="https://gist.github.com/nisrulz/11c0d63428b108f10c83.js"></script>
 
 [<<&nbsp;&nbsp;&nbsp;Übersicht](Übungen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 2 | Variablen&nbsp;&nbsp;&nbsp;>>](Übung-2-|-Variablen)
