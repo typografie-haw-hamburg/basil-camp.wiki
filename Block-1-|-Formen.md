@@ -1,4 +1,4 @@
-### 1.1
+### B 1.1
 ```js
 // @includepath "~/Documents/;%USERPROFILE%Documents";
 // @include "basiljs/basil.js";
@@ -18,7 +18,7 @@ function draw() {
 b.go();
 ```
 
-### 1.2
+### B 1.2
 ```js
 // @includepath "~/Documents/;%USERPROFILE%Documents";
 // @include "basiljs/basil.js";
@@ -38,7 +38,7 @@ function draw() {
 b.go();
 ```
 
-### 1.3
+### B 1.3
 ```js
 // @includepath "~/Documents/;%USERPROFILE%Documents";
 // @include "basiljs/basil.js";
@@ -64,7 +64,7 @@ function draw() {
 b.go();
 ```
 
-### 1.4
+### B 1.4
 ```js
 // @includepath "~/Documents/;%USERPROFILE%Documents";
 // @include "basiljs/basil.js";

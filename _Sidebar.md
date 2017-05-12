@@ -11,7 +11,7 @@
 * [Ü 6 | Text](Übung-6-|-Text)
 * [Ü 7 | Bilder](Übung-7-|-Bilder)
 
-**[[Blocks]]**
+**[Blocks](Home)**
 * [B 1 | Formen](Block-1-|-Formen)
 * [B 2 | Variablen](Block-2-|-Variablen)
 * [B 3 | Wiederholung](Block-3-|-Wiederholung)
