@@ -1,161 +1,251 @@
-### Ü 4.1 b.lines
-Schreibt ein Skript, das auf eurer Seite Linien zeichnet. Die Anzahl der Linien bestimmt ihr mit einer `prompt()`-Abfrage. Die Challenge ist, dass die Linien aneinander hängen sollen, am Ende also eine wilde, zusammenhängende Linie in dem InDesign-Dokument entsteht. Dazu verwendet ihr wieder `b.beginShape()`, `b.vertex()` und `b.endShape()`.
+### B 4.1
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
 
-### Ü 4.2 b.link
-Erweitert euer Skript nun, sodass an jeder Gelenkstelle ein Kreis gezeichnet wird.
+// Zufallszahlen auswürfeln
 
-### Ü 4.3 b.ifLink
-Baut nun noch eine `if`-Abfrage mit ein. Die Kreise sollen nur noch auf der unteren Hälfte der Seite auf den Gelenken gezeichnet werden. Arbeitet dazu wieder mit den Systemvariable `b.height`.
+function draw() {
 
-Alternativ könnt ihr zufällig bestimmen lassen, an welchen Gelenken die Kreise gezeichnet werden sollen.
+  b.clear(b.doc());
+  b.units(b.MM);
+
+  var one = b.random(10);
+  var two = b.random(24, 38);
+
+  var twoRound = b.round(two);
+  var twoFloor = b.floor(two);
+  var twoCeil = b.ceil(two);
+
+  b.println("one is " + one);
+  b.println("two is " + two);
+
+  b.println("twoRound is " + twoRound);
+  b.println("twoFloor is " + twoFloor);
+  b.println("twoCeil is " + twoCeil);
+
+}
+
+b.go();
+```
+
+### B 4.2.1
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Kreise in zufälliger Position
+
+function draw() {
+
+  b.clear(b.doc());
+  b.units(b.MM);
+  b.noFill();
+
+  for (var i = 0; i < 40; i++) {
+    var randomX = b.random(b.width);
+    var randomY = b.random(b.height);
+    b.ellipse(randomX, randomY, 40, 40);
+  }
+
+}
+
+b.go();
+```
+
+### B 4.2.2
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Kreise in zufälliger Position mit zufälliger Größe
+
+function draw() {
+
+  b.clear(b.doc());
+  b.units(b.MM);
+  b.noFill();
+
+  for (var i = 0; i < 40; i++) {
+    var randomX = b.random(b.width);
+    var randomY = b.random(b.height);
+    var randomRadius = b.random(5, 60);
+    b.ellipse(randomX, randomY, randomRadius, randomRadius);
+  }
+
+}
+
+b.go();
+```
+
+### B 4.3.1
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Kreise mit einer zufälligen Farbe
+
+function draw() {
+
+  b.clear(b.doc());
+  b.units(b.MM);
+  b.noFill();
+
+  var randomColor = b.color( b.random(255), b.random(255), b.random(255) );
+  b.fill(randomColor);
+
+  for (var i = 0; i < 40; i++) {
+    var randomX = b.random(b.width);
+    var randomY = b.random(b.height);
+    var randomRadius = b.random(5, 60);
+    b.ellipse(randomX, randomY, randomRadius, randomRadius);
+  }
+
+}
+
+b.go();
+```
+
+### B 4.3.2
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Kreise mit zufälligen Farben
+
+function draw() {
+
+  b.clear(b.doc());
+  b.units(b.MM);
+  b.noFill();
+
+  for (var i = 0; i < 40; i++) {
+    var randomX = b.random(b.width);
+    var randomY = b.random(b.height);
+    var randomRadius = b.random(5, 60);
+
+    var randomColor = b.color( b.random(255), b.random(255), b.random(255) );
+    b.fill(randomColor);
+
+    b.ellipse(randomX, randomY, randomRadius, randomRadius);
+  }
+
+}
+
+b.go();
+```
+
+### B 4.4.1
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Kreise mit zwei Farben
+
+function draw() {
+
+  b.clear(b.doc());
+  b.units(b.MM);
+  b.noFill();
+
+  var red = b.color(255, 0, 0);
+  var blue = b.color(0, 0, 255);
+
+  for (var i = 0; i < 40; i++) {
+    var randomX = b.random(b.width);
+    var randomY = b.random(b.height);
+    var randomRadius = b.random(5, 60);
+
+    var randomNumber = b.random(10);
+
+    if(randomNumber < 5) {
+      b.fill(red);
+    } else {
+      b.fill(blue);
+    }
+
+    b.ellipse(randomX, randomY, randomRadius, randomRadius);
+  }
+
+}
+
+b.go();
+```
+
+### B 4.4.2
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Zufällige Formen und Farben abhängig von der Kreisgröße
+
+function draw() {
+
+  b.clear(b.doc());
+  b.units(b.MM);
+  b.noFill();
+  b.rectMode(b.CENTER);
+
+  var red = b.color(255, 0, 0);
+  var blue = b.color(0, 0, 255);
+
+  for (var i = 0; i < 40; i++) {
+    var randomX = b.random(b.width);
+    var randomY = b.random(b.height);
+    var randomRadius = b.random(5, 60);
+
+    if(randomRadius > 30) {
+      b.fill(red);
+      b.rect(randomX, randomY, randomRadius, randomRadius);
+    } else {
+      b.fill(blue);
+      b.ellipse(randomX, randomY, randomRadius, randomRadius);
+    }
+  }
+
+}
+
+b.go();
+```
+
+### B 4.4.3
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Zufällige Formen mit User-Abfrage
+
+function draw() {
+
+  b.clear(b.doc());
+  b.units(b.MM);
+  b.noFill();
+  b.rectMode(b.CENTER);
+
+  var shapeNumber = prompt("Wie viele Formen sollen gezeichnet werden?", 20);
+
+  var red = b.color(255, 0, 0);
+  var blue = b.color(0, 0, 255);
+
+  for (var i = 0; i < shapeNumber; i++) {
+    var randomX = b.random(b.width);
+    var randomY = b.random(b.height);
+    var randomRadius = b.random(5, 30);
+
+    if(randomRadius > 15) {
+      b.fill(red);
+      b.rect(randomX, randomY, randomRadius, randomRadius);
+    } else {
+      b.fill(blue);
+      b.ellipse(randomX, randomY, randomRadius, randomRadius);
+    }
+  }
+
+}
+
+b.go();
+```
 
 <br>
 
-## Lösungen
-
-### Ü 4.1
-```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
-
-function draw() {
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var lines = prompt("Wie viele Linien soll ich zeichnen?", 50);
-
-  var x = b.random(0, b.width);
-  var y = b.random(0, b.height);
-
-  b.beginShape();
-
-  for(var j = 0; j < lines; j++) {
-    b.vertex(x, y);
-    x = b.random(0, b.width);
-    y = b.random(0, b.height);
-  }
-
-  b.endShape();
-
-}
-
-b.go();
-```
-
-### Ü 4.2
-```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
-
-function draw() {
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var lines = prompt("Wie viele Linien soll ich zeichnen?", 50);
-
-  var x = b.random(0, b.width);
-  var y = b.random(0, b.height);
-  var dia = 10;
-
-  b.beginShape();
-
-  for(var j = 0; j < lines; j++) {
-    b.fill(0);
-    b.ellipse(x, y, dia, dia);
-    b.noFill();
-
-    b.vertex(x, y);
-    x = b.random(0, b.width);
-    y = b.random(0, b.height);
-  }
-
-  b.endShape();
-
-}
-
-b.go();
-```
-
-### Ü 4.3 A
-```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
-
-function draw() {
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-
-  var lines = prompt("Wie viele Linien soll ich zeichnen?", 50);
-
-  var x = b.random(0, b.width);
-  var y = b.random(0, b.height);
-  var dia = 10;
-
-  b.beginShape();
-
-  for(var i = 0; i < lines; i++) {
-    if(y >= b.height / 2) {
-      b.fill(0);
-      b.ellipse(x, y, dia, dia);
-      b.noFill();
-    }
-
-    b.vertex(x, y);
-    x = b.random(0, b.width);
-    y = b.random(0, b.height);
-  }
-
-  b.endShape();
-
-}
-
-b.go();
-```
-
-### Ü 4.3 B
-```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
-
-function draw() {
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-
-  var lines = prompt("Wie viele Linien soll ich zeichnen?", 50);
-
-  var x = b.random(0, b.width);
-  var y = b.random(0, b.height);
-  var dia = 10;
-
-  b.beginShape();
-
-  for(var i = 0; i < lines; i++) {
-    var randomCounter = b.random();
-
-    if(randomCounter >= 0.5) {
-      b.fill(0);
-      b.ellipse(x, y, dia, dia);
-      b.noFill();
-    }
-
-    b.vertex(x, y);
-    x = b.random(0, b.width);
-    y = b.random(0, b.height);
-  }
-
-  b.endShape();
-
-}
-
-b.go();
-```
-
-<br>
-
-[<<&nbsp;&nbsp;&nbsp;Übung 3 | Wiederholung](Übung-3-|-Wiederholung) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 5 | Arrays&nbsp;&nbsp;&nbsp;>>](Übung-5-|-Arrays)
+[<<&nbsp;&nbsp;&nbsp;Block 3 | Wiederholung](Block-3-|-Wiederholung) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Block 5 | Arrays&nbsp;&nbsp;&nbsp;>>](Block-5-|-Arrays)
