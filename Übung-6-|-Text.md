@@ -5,17 +5,12 @@ Ladet mit basil.js einen Text, den ihr mitgebracht habe in euer Dokument. Dieser
 Wählt nun den Text mit dem Auswahlwerkzeug aus und schreibt ein neues Skript, das den ausgewählten Textrahmen erkennt und in einer Variable speichert. Lasst euch in der Konsole oder mit `alert()` die Anzahl der Wörter ausgeben.
 
 ### Ü 6.3 b.linkText
-Im Package von basil.js sind auch Beispielskripte dabei. Die findet ihr in InDesign unter
-
-  Hilfsprogramme → Skripte → basiljs → examples.
-
-Dort gibt es in dem Unterordner Typography ein Beispiel mit dem Namen linkTextFrames. Seht euch das Skript in Sublime an und versucht, es auf euer Skript zu übertragen. Dazu ladet ihr wie in 6.1 einen Text in euer Dokument, den Textrahmen müsst ihr so klein halten, dass Übersatztext entsteht.
+Beim basil.js-Download sind auch Beispielskripte dabei. Im Ordner `exampleScripts → typography` findet ihr ein Script namens `linkTextFrames`. Öffnet das Script in Sublime und probiert es aus. Versucht dann euer vorheriges Script so zu ändern, dass der Text ebenfalls von einem Textrahmen in den nächsten fließt. Beachtet, dass ihr dafür den Textrahmen   so klein halten müsst, dass Übersatztext entsteht.
 
 ### Ü 6.4 b.creative
 Der Text steht in einem oder mehreren mit einander verlinkten Textrahmen, jetzt könnt ihr euch endlich an den Wörtern und Buchstaben austoben! Speichert wie gehabt die Wörter oder Buchstaben in einem Array.
 
-
-Im Typo-Cheatsheet sind die Funktionen aufgelistet, die ihr verwenden könnt. Sucht euch zwei davon aus und wendet sie an.
+Im Typo-Cheatsheet sind die Funktionen aufgelistet, mit denen ihr den Text formatieren könnt. Sucht euch zwei davon aus und wendet sie an.
 
 _optional_:<br>
 Für die, die es noch wilder treiben wollen: sucht euch ein Wort aus, das sich im eurem Text ein paar mal wiederholt. Versucht, diese mit Linien zu verbinden. Um zu überprüfen, ob es sich um die selben Wörter handelt, arbeitet ihr mit der Eigenschaft `contents`. Um die Positionen der Linien zu bestimmen, findet ihr mit `b.bounds()` die Werte der entsprechenden Wörter heraus.
