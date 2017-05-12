@@ -23,4 +23,52 @@ _Achtung: jeder Variablenname darf in einem Skript nur einmal vorkommen. Falls i
 
 <br>
 
+## Lösungen
+
+### Ü 2.1
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+function draw() {
+
+  b.noFill();
+  b.clear(b.doc());
+  b.rectMode(b.CENTER);
+
+  // tits
+  b.fill(50);
+  b.rect(100, 100, 30, 30);
+  b.rect(150, 100, 30, 30);
+
+  // nipples
+  b.fill(200);
+  b.rect(100, 100, 5, 5);
+  b.rect(150, 100, 5, 5);
+
+}
+
+b.go();
+```
+
+### Ü 2.2
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+function draw() {
+
+  b.clear(b.doc());
+  b.units(b.MM);
+
+  b.line(150, 100, 180, 120);
+  b.line(180, 120, 130, 120);
+  b.line(130, 120, 150, 100);
+
+}
+
+b.go();
+```
+<br>
+
 [<<&nbsp;&nbsp;&nbsp;Übung 1 | Formen](Übung-1-|-Formen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 3 | Wiederholung&nbsp;&nbsp;&nbsp;>>](Übung-3-|-Wiederholung)
