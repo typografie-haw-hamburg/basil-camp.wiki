@@ -8,7 +8,7 @@ Schreibt ein Skript, das in der Mitte der Seite ein Quadrat zeichnet.
 Wieder ein Dreieck! Verwendet diesmal `b.beginShape()` und `b.endShape()`. Damit der Pfad auch geschlossen wird, schreibt ihr diesmal `b.beginShape(b.CLOSE)`. Nun könnt ihr das Dreieck einfärben – erkennt ihr im Ergebnis den Unterschied zum Dreieck der letzten Übung?
 
 ### Ü 2.4 b.typoTeaser
-Fügt nun in euer triangle-Skript folgenden Code ein und seht was passiert:
+Fügt nun in euer Triangle-Script folgenden Code ein und seht was passiert:
 
 ```js
 var myText = "I LOVE MY TRIANGLE"; 
@@ -34,17 +34,15 @@ function draw() {
 
   b.noFill();
   b.clear(b.doc());
+  b.units(b.MM);
   b.rectMode(b.CENTER);
 
-  // tits
-  b.fill(50);
-  b.rect(100, 100, 30, 30);
-  b.rect(150, 100, 30, 30);
+  var xPos = b.width / 2;
+  var yPos = b.height / 2;
+  var sideLength = 50;
 
-  // nipples
-  b.fill(200);
-  b.rect(100, 100, 5, 5);
-  b.rect(150, 100, 5, 5);
+  b.rect(xPos, yPos, sideLength, sideLength);
+  b.rect(xPos, yPos, sideLength * 2, sideLength * 2);
 
 }
 
@@ -58,17 +56,24 @@ b.go();
 
 function draw() {
 
+  b.noFill();
   b.clear(b.doc());
   b.units(b.MM);
+  b.rectMode(b.CENTER);
 
-  b.line(150, 100, 180, 120);
-  b.line(180, 120, 130, 120);
-  b.line(130, 120, 150, 100);
+  var xPos = b.width / 2;
+  var yPos = b.height / 2;
+  var sideLength = 50;
+
+  b.rect(xPos, yPos, sideLength, sideLength);
 
 }
 
 b.go();
 ```
+
+### Ü 2.3
+
 <br>
 
 [<<&nbsp;&nbsp;&nbsp;Übung 1 | Formen](Übung-1-|-Formen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 3 | Wiederholung&nbsp;&nbsp;&nbsp;>>](Übung-3-|-Wiederholung)
