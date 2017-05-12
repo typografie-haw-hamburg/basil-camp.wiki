@@ -8,4 +8,41 @@ Ihr seid wieder an der Reihe! Versucht, mit einem Bild eurer Wahl einen tollen E
 
 <br>
 
+## Lösungen
+
+### Ü 7.1
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+function draw() {
+
+  b.clear(b.doc());
+  b.noStroke();
+
+
+  for (var i = 1; i < 10; i++) {
+    var img = b.image("mirror_" + i + ".png", 0, 0);
+
+    var imgWidth = b.itemWidth(img);
+    var imgHeight = b.itemHeight(img);
+
+    var xPos = 0;
+    var yPos = 0;
+
+    var targetWidth = 300;
+    var targetHeight = targetWidth / imgWidth * imgHeight;
+
+    b.transformImage(img, xPos, yPos, targetWidth, targetHeight);
+    b.addPage();
+
+  }
+
+}
+
+b.go();
+```
+
+<br>
+
 [<<&nbsp;&nbsp;&nbsp;Übung 6 | Text](Übung-6-|-Text) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übersicht&nbsp;&nbsp;&nbsp;>>](Übungen)
