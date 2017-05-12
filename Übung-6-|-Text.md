@@ -17,7 +17,7 @@ Für die, die es noch wilder treiben wollen: sucht euch ein Wort aus, das sich i
 
 <br>
 
-## Lösungen
+<!-- ## Lösungen
 
 ### Ü 6.1
 ```js
@@ -91,6 +91,6 @@ function draw() {
 b.go();
 ```
 
-<br>
+<br> -->
 
 [<<&nbsp;&nbsp;&nbsp;Übung 5 | Arrays](Übung-5-|-Arrays) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 7 | Bilder&nbsp;&nbsp;&nbsp;>>](Übung-7-|-Bilder)

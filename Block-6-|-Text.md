@@ -1,4 +1,4 @@
-### B 6.1
+<!-- ### B 6.1
 ```js
 // @includepath "~/Documents/;%USERPROFILE%Documents";
 // @include "basiljs/basil.js";
@@ -201,6 +201,6 @@ function draw() {
 b.go();
 ```
 
-<br>
+<br> -->
 
 [<<&nbsp;&nbsp;&nbsp;Block 5 | Arrays](Block-5-|-Arrays) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Block 7 | Bilder&nbsp;&nbsp;&nbsp;>>](Block-7-|-Bilder)

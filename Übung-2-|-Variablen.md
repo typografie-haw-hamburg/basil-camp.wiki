@@ -23,7 +23,7 @@ _Achtung: jeder Variablenname darf in einem Skript nur einmal vorkommen. Falls i
 
 <br>
 
-## Lösungen
+<!-- ## Lösungen
 
 ### Ü 2.1
 ```js
@@ -150,6 +150,6 @@ function draw() {
 b.go();
 ```
 
-<br>
+<br> -->
 
 [<<&nbsp;&nbsp;&nbsp;Übung 1 | Formen](Übung-1-|-Formen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 3 | Wiederholung&nbsp;&nbsp;&nbsp;>>](Übung-3-|-Wiederholung)
