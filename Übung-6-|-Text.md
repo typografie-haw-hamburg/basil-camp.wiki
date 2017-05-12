@@ -20,6 +20,66 @@ Im Typo-Cheatsheet sind die Funktionen aufgelistet, die ihr verwenden könnt. Su
 _optional_:<br>
 Für die, die es noch wilder treiben wollen: sucht euch ein Wort aus, das sich im eurem Text ein paar mal wiederholt. Versucht, diese mit Linien zu verbinden. Um zu überprüfen, ob es sich um die selben Wörter handelt, arbeitet ihr mit der Eigenschaft `contents`. Um die Positionen der Linien zu bestimmen, findet ihr mit `b.bounds()` die Werte der entsprechenden Wörter heraus.
 
+<br>
+
+## Lösungen
+
+### Ü 6.1
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+function draw() {
+
+  b.noFill();
+  b.clear(b.doc());
+  b.units(b.MM);
+  b.rectMode(b.CENTER);
+
+  var xPos = b.width / 2;
+  var yPos = b.height / 2;
+  var sideLength = 50;
+
+  b.rect(xPos, yPos, sideLength, sideLength);
+  b.rect(xPos, yPos, sideLength * 2, sideLength * 2);
+
+}
+
+b.go();
+```
+
+### Ü 6.2
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+function draw() {
+
+  b.noFill();
+  b.clear(b.doc());
+  b.units(b.MM);
+  b.rectMode(b.CENTER);
+
+  var xPos = b.width / 2;
+  var yPos = b.height / 2;
+  var sideLength = 50;
+
+  b.rect(xPos, yPos, sideLength, sideLength);
+
+}
+
+b.go();
+```
+
+### Ü 6.3
+```js
+
+```
+
+### Ü 6.4
+```js
+
+```
 
 <br>
 
