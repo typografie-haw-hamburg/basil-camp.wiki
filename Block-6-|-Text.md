@@ -1,95 +1,200 @@
-### Ü 6.1 b.load
-Ladet mit basil.js einen Text, den ihr mitgebracht habe in euer Dokument. Dieser muss davor im Ordner `data` liegen. Platziert ihn nach eurer Lust und Laune in dem Dokument und richtet ihn mit der Funktion `b.textAlign()`. Was in die Klammer muss (und kann), findet ihr natürlich in der reference von basil.js. Blocksatz oder Flattersatz – nehmt, was ihr wollt.
-
-### Ü 6.2 b.select
-Wählt nun den Text mit dem Auswahlwerkzeug aus und schreibt ein neues Skript, das den ausgewählten Textrahmen erkennt und in einer Variable speichert. Lasst euch in der Konsole oder mit `alert()` die Anzahl der Wörter ausgeben.
-
-### Ü 6.3 b.linkText
-Im Package von basil.js sind auch Beispielskripte dabei. Die findet ihr in InDesign unter
-
-  Hilfsprogramme → Skripte → basiljs → examples.
-
-Dort gibt es in dem Unterordner Typography ein Beispiel mit dem Namen linkTextFrames. Seht euch das Skript in Sublime an und versucht, es auf euer Skript zu übertragen. Dazu ladet ihr wie in 6.1 einen Text in euer Dokument, den Textrahmen müsst ihr so klein halten, dass Übersatztext entsteht.
-
-### Ü 6.4 b.creative
-Der Text steht in einem oder mehreren mit einander verlinkten Textrahmen, jetzt könnt ihr euch endlich an den Wörtern und Buchstaben austoben! Speichert wie gehabt die Wörter oder Buchstaben in einem Array.
-
-
-Im Typo-Cheatsheet sind die Funktionen aufgelistet, die ihr verwenden könnt. Sucht euch zwei davon aus und wendet sie an.
-
-_optional_:<br>
-Für die, die es noch wilder treiben wollen: sucht euch ein Wort aus, das sich im eurem Text ein paar mal wiederholt. Versucht, diese mit Linien zu verbinden. Um zu überprüfen, ob es sich um die selben Wörter handelt, arbeitet ihr mit der Eigenschaft `contents`. Um die Positionen der Linien zu bestimmen, findet ihr mit `b.bounds()` die Werte der entsprechenden Wörter heraus.
-
-<br>
-
-## Lösungen
-
-### Ü 6.1
+### B 6.1
 ```js
 // @includepath "~/Documents/;%USERPROFILE%Documents";
 // @include "basiljs/basil.js";
+
+// Text aus Datei laden
 
 function draw() {
 
   b.clear(b.doc());
   b.units(b.MM);
 
-  // textfile und das InDesign-Dokument müssen davor im Ordner data gespeichert werden
-  var content = b.loadString("EinHundKommtSeltenAllein.txt");
+  // Textdatei muss in einem Ordner names data gesichert sein
+  var myText = b.loadString("Ahnenforschung.txt");
 
-  var tfX = 10;
-  var tfY = 10;
-  var tfWidth = b.width - 2 * tfX;
-  var tfHeigth = b.height - 2 * tfY;
+  var x = 10;
+  var y = 10;
+  var w = b.width - 2 * x;
+  var h = b.height - 2 * y;
 
-  b.textAlign(Justification.FULLY_JUSTIFIED);
-  b.text(content, tfX, tfY, tfWidth, tfHeigth);
-}
-
-b.go();
-```
-
-### Ü 6.2
-```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
-
-function draw() {
-
-  b.units(b.MM);
-
-  var mySelection = b.selection();
-
-  var myWords = b.words(mySelection);
-
-  confirm("In dem Text stehen " + myWords.length + " Woerter.");
+  b.text(myText, x, y, w, h);
 
 }
 
 b.go();
 ```
 
-### Ü 6.3
+### B 6.2.1
 ```js
 // @includepath "~/Documents/;%USERPROFILE%Documents";
 // @include "basiljs/basil.js";
 
+// Text in Wörter und Buchstaben zerlegen
+
 function draw() {
-  b.clear(b.doc());
-  b.units(b.MM);
 
-  var myText = b.loadString("EinHundKommtSeltenAllein.txt");
+  var textFrame = b.selection();
 
-  var tfX = 10;
-  var tfY = 10;
-  var tfWidth = 100;
-  var tfHeight = 100;
+  var words = b.words(textFrame);
+  var chars = b.characters(textFrame);
 
-  b.textAlign(Justification.FULLY_JUSTIFIED);
+  alert("In dem Textfeld stehen " + words.length + " Wörter …");
+  alert("… aus " + chars.length + " Zeichen.");
 
-  var tfA = b.text(myText, tfX, tfY, tfWidth, tfHeight);
-  var tfB = b.text("", tfX, tfY + 150, tfWidth, tfHeight);
-  b.linkTextFrames(tfA, tfB);
+}
+
+b.go();
+```
+
+### B 6.2.2
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Bestimmtes Wort formatieren
+
+function draw() {
+
+  var textFrame = b.selection();
+
+  var words = b.words(textFrame);
+  var chars = b.characters(textFrame);
+
+  // falsch: zeigt nur das Wort-Objekt
+  alert(words[3]);
+
+  // richtig: zeigt den String eines Worts
+  alert(words[3].contents);
+
+  var myWord = words[5];
+
+  b.typo(myWord, "pointSize", 60);
+  b.typo(myWord, "fillColor", b.color(255, 0, 0));
+  b.typo(myWord, "skew", 24);
+
+}
+
+b.go();
+```
+
+### B 6.2.3
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Wörter zufällig formatieren
+
+function draw() {
+
+  var textFrame = b.selection();
+
+  var words = b.words(textFrame);
+
+  for (var i = 0; i < words.length; i++) {
+    var myWord = words[i];
+    b.typo(myWord, "baselineShift", b.random(-8, 8));
+    b.typo(myWord, "pointSize", b.random(4, 30));
+  }
+
+}
+
+b.go();
+```
+
+### B 6.3.1
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Wortanfänge markieren
+
+function draw() {
+
+  var textFrame = b.selection();
+
+  var words = b.words(textFrame);
+
+  var thirdWord = words[2];
+  var thirdWordBounds = b.bounds(thirdWord);
+
+  // inspect bounds in console
+  b.inspect(thirdWordBounds);
+
+  b.noStroke();
+  b.fill(255, 0, 0);
+
+  for (var i = 0; i < words.length; i++) {
+    var myWord = words[i];
+    var myBounds = b.bounds(myWord);
+
+    b.ellipse(myBounds.left, myBounds.baseline, 4, 4);
+  }
+
+}
+
+b.go();
+```
+
+### B 6.3.2
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Boxen um Wörter zeichnen
+
+function draw() {
+
+  var textFrame = b.selection();
+
+  var words = b.words(textFrame);
+
+  b.noStroke();
+  b.fill(255, 0, 0);
+
+  for (var i = 0; i < words.length; i++) {
+    var myWord = words[i];
+    var myBounds = b.bounds(myWord);
+
+    b.rect(myBounds.left, myBounds.top, myBounds.width, myBounds.height);
+  }
+
+}
+
+b.go();
+```
+
+### B 6.4
+```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
+
+// Bestimmte Wörter markieren
+
+function draw() {
+
+  var textFrame = b.selection();
+
+  var words = b.words(textFrame);
+
+  var thirdWordBounds = b.bounds(words[2]);
+
+  // inspect bounds in console
+  b.inspect(thirdWordBounds);
+
+  b.noStroke();
+  b.fill(255, 0, 0);
+
+  for (var i = 0; i < words.length; i++) {
+    var myWord = words[i];
+    var myWordContents = myWord.contents;
+
+    if(b.startsWith(myWordContents, "a")) {
+      var myBounds = b.bounds(myWord);
+
+      b.rect(myBounds.left, myBounds.top, myBounds.width, myBounds.height);
+    }
+  }
 
 }
 
@@ -98,4 +203,4 @@ b.go();
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Übung 5 | Arrays](Übung-5-|-Arrays) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 7 | Bilder&nbsp;&nbsp;&nbsp;>>](Übung-7-|-Bilder)
+[<<&nbsp;&nbsp;&nbsp;Block 5 | Arrays](Block-5-|-Arrays) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Block 7 | Bilder&nbsp;&nbsp;&nbsp;>>](Block-7-|-Bilder)
