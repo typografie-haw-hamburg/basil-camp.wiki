@@ -1,4 +1,8 @@
-Drucken im Workshop auf A3+
+Sublime Settings
+basil.js
+Texte
+Bilder
+Cheat Sheets
 
 ## Druckeinstellungen in InDesign
 

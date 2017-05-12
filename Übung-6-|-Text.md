@@ -31,18 +31,19 @@ Für die, die es noch wilder treiben wollen: sucht euch ein Wort aus, das sich i
 
 function draw() {
 
-  b.noFill();
   b.clear(b.doc());
   b.units(b.MM);
-  b.rectMode(b.CENTER);
 
-  var xPos = b.width / 2;
-  var yPos = b.height / 2;
-  var sideLength = 50;
+  // textfile und das InDesign-Dokument müssen davor im Ordner data gespeichert werden
+  var content = b.loadString("EinHundKommtSeltenAllein.txt");
 
-  b.rect(xPos, yPos, sideLength, sideLength);
-  b.rect(xPos, yPos, sideLength * 2, sideLength * 2);
+  var tfX = 10;
+  var tfY = 10;
+  var tfWidth = b.width - 2 * tfX;
+  var tfHeigth = b.height - 2 * tfY;
 
+  b.textAlign(Justification.FULLY_JUSTIFIED);
+  b.text(content, tfX, tfY, tfWidth, tfHeigth);
 }
 
 b.go();
@@ -55,16 +56,13 @@ b.go();
 
 function draw() {
 
-  b.noFill();
-  b.clear(b.doc());
   b.units(b.MM);
-  b.rectMode(b.CENTER);
 
-  var xPos = b.width / 2;
-  var yPos = b.height / 2;
-  var sideLength = 50;
+  var mySelection = b.selection();
 
-  b.rect(xPos, yPos, sideLength, sideLength);
+  var myWords = b.words(mySelection);
+
+  confirm("In dem Text stehen " + myWords.length + " Woerter.");
 
 }
 
@@ -73,12 +71,29 @@ b.go();
 
 ### Ü 6.3
 ```js
+// @includepath "~/Documents/;%USERPROFILE%Documents";
+// @include "basiljs/basil.js";
 
-```
+function draw() {
+  b.clear(b.doc());
+  b.units(b.MM);
 
-### Ü 6.4
-```js
+  var myText = b.loadString("EinHundKommtSeltenAllein.txt");
 
+  var tfX = 10;
+  var tfY = 10;
+  var tfWidth = 100;
+  var tfHeight = 100;
+
+  b.textAlign(Justification.FULLY_JUSTIFIED);
+
+  var tfA = b.text(myText, tfX, tfY, tfWidth, tfHeight);
+  var tfB = b.text("", tfX, tfY + 150, tfWidth, tfHeight);
+  b.linkTextFrames(tfA, tfB);
+
+}
+
+b.go();
 ```
 
 <br>
