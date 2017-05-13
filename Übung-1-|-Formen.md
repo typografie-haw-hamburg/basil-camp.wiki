@@ -6,7 +6,7 @@ Zeichnet ein Dreieck aus drei Linien. Achtet darauf, dass sich die Linien an den
 
 <br>
 
-<!-- ## Lösungen
+## Lösungen
 
 ### Ü 1.1
 ```js
@@ -52,6 +52,6 @@ function draw() {
 
 b.go();
 ```
-<br> -->
+<br>
 
 [<<&nbsp;&nbsp;&nbsp;Übersicht](Übungen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 2 | Variablen&nbsp;&nbsp;&nbsp;>>](Übung-2-|-Variablen)
