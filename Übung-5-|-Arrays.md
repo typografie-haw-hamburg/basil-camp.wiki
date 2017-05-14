@@ -13,7 +13,7 @@ Schreibt ein Script, dass zufällig sechs Lottozahlen auswürfelt und in sechs T
 
 <br>
 
-<!-- ## Lösungen
+## Lösungen
 
 ### Ü 5.1
 ```js
@@ -129,6 +129,6 @@ function draw() {
 b.go();
 ```
 
-<br> -->
+<br>
 
 [<<&nbsp;&nbsp;&nbsp;Übung 4 | Zufall](Übung-4-|-Zufall) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 6 | Text&nbsp;&nbsp;&nbsp;>>](Übung-6-|-Text)
