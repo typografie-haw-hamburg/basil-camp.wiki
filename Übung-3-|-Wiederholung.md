@@ -9,7 +9,7 @@ Entwickelt ausgehend von eurem Minuszeichen-Raster eine interessante Gestaltung 
 
 <br>
 
-<!-- ## Lösungen
+## Lösungen
 
 ### Ü 3.1
 ```js
@@ -71,6 +71,6 @@ function draw() {
 b.go();
 ```
 
-<br> -->
+<br>
 
 [<<&nbsp;&nbsp;&nbsp;Übung 2 | Variablen](Übung-2-|-Variablen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 4 | Zufall&nbsp;&nbsp;&nbsp;>>](Übung-4-|-Zufall)

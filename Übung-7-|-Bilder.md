@@ -8,7 +8,7 @@ Ihr seid wieder an der Reihe! Versucht, mit einem Bild eurer Wahl einen tollen E
 
 <br>
 
-<!-- ## Lösungen
+## Lösungen
 
 ### Ü 7.1
 ```js
@@ -43,6 +43,6 @@ function draw() {
 b.go();
 ```
 
-<br> -->
+<br>
 
 [<<&nbsp;&nbsp;&nbsp;Übung 6 | Text](Übung-6-|-Text) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übersicht&nbsp;&nbsp;&nbsp;>>](Übungen)
